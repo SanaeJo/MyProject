@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+
+# Parser output
+.output_parser/
+
+# Logs
+logs/
+
+# Pytest cache
+.pytest_cache/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Mac system files
+.DS_Store
